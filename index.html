@@ -2,9 +2,62 @@
 <html>
 <head>
 <title>My Movie Hub</title>
+<style>
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    margin:0;
+}
+h1{
+    text-align:center;
+    padding:20px;
+}
+.movies{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+.card{
+    background:#222;
+    border-radius:10px;
+    width:180px;
+    text-align:center;
+    padding:10px;
+}
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+</style>
 </head>
-<body style="background:black;color:white;text-align:center;font-family:Arial;">
+
+<body>
+
 <h1>🎬 My Movie Hub</h1>
-<p>Welcome to my first website!</p>
+
+<div class="movies">
+
+<div class="card">
+<img src="https://via.placeholder.com/180x270?text=Movie+1" alt="Movie 1">
+<h3>Movie 1</h3>
+<p>⭐ 8.5/10</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/180x270?text=Movie+2" alt="Movie 2">
+<h3>Movie 2</h3>
+<p>⭐ 9.0/10</p>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/180x270?text=Movie+3" alt="Movie 3">
+<h3>Movie 3</h3>
+<p>⭐ 8.8/10</p>
+</div>
+
+</div>
+
 </body>
 </html>
